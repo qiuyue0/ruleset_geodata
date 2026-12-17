@@ -1,5 +1,6 @@
 # Loon rule set converted from Mihomo format.
 # Source: https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/apple-cn.list
+DOMAIN,amp-api-edge.media.apple.com
 DOMAIN,amp-api.podcasts.apple.com
 DOMAIN,cdn-cn.apple-mapkit.com
 DOMAIN,certs-lb.apple.com.akadns.net
