@@ -8,6 +8,7 @@ DOMAIN,cl2-cdn.origin-apple.com.akadns.net
 DOMAIN,communities.apple.com
 DOMAIN,configuration.ls.apple.com
 DOMAIN,crl-lb.apple.com.akadns.net
+DOMAIN,device-config.pcms.apple.com
 DOMAIN,discussionschinese.apple.com
 DOMAIN,fides-pol.apple.com
 DOMAIN,gspe12-cn-ssl.ls.apple.com
