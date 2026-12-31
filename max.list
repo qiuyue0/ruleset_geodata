@@ -1,5 +1,6 @@
 # Loon rule set converted from Mihomo format.
 # Source: https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/max.list
+DOMAIN,d1mgq2hv32qvw2.cloudfront.net
 DOMAIN-SUFFIX,beforeigners.com
 DOMAIN-SUFFIX,brightline.tv
 DOMAIN-SUFFIX,cinemax.com
